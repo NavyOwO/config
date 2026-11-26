@@ -189,6 +189,17 @@
       wl-clipboard
       yt-dlp
       zathura
+
+      (writeShellApplication {
+        name = "flameshot-run";
+        text = ''
+          flameshot gui -r | wl-copy &
+          grep -m1 flameshot < <(nc -U "$XDG_RUNTIME_DIR/hypr/$HYPRLAND_INSTANCE_SIGNATURE/.socket2.sock")
+          pkill -SIGUSR1 waybar
+          wait
+          pkill -SIGUSR1 waybar
+        '';
+      })
     ];
 
     programs = {

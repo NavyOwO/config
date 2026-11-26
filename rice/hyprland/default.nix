@@ -114,7 +114,7 @@
         };
 
         binds = f: with f; {
-          Print = raw (execR "flameshot" {
+          Print = raw (execR "flameshot-run" {
             decorate = false;
             dim_around = false;
             floating = true;
