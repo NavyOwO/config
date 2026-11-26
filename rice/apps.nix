@@ -29,13 +29,12 @@
   i18n.extraLocaleSettings.LC_TIME = "en_US.UTF-8";
 
   rice.unfreeNames = [
-    "steam"
-    "steam-unwrapped"
-    "wootility"
     "lunarclient"
     "osu-lazer-bin"
     "p7zip"
-    "vscode"
+    "steam"
+    "steam-unwrapped"
+    "wootility"
   ];
 
   hardware = {
@@ -186,7 +185,6 @@
       thunderbird
       timezonemap
       umu-launcher
-      vscode
       wine
       wl-clipboard
       yt-dlp
