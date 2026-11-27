@@ -62,6 +62,7 @@
         ".config/GIMP" = { };
         ".config/dolphinrc" = { };
         ".config/kdenliverc" = { };
+        ".config/rustdesk" = { };
 
         ".mixxx" = { };
         ".java" = { };
@@ -169,6 +170,7 @@
       nicotine-plus
       nixpkgs-fmt
       nmap
+      rustdesk-flutter
       nvtop
       openrgb
       openttd
