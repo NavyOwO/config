@@ -15,7 +15,7 @@
         zfullfs
         ;
 
-      inherit (obscura.nvidia.entries) nvtop;
+      #inherit (obscura.nvidia.entries) nvtop;
     })
   );
 }
