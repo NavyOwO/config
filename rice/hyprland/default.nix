@@ -138,7 +138,8 @@ in
 
               C-S-d = exec "equibop --toggle-deafen";
               F8 = raw (dsp ''pass({ window = "class:com.obsproject.Studio" })'');
-              Return = exec "foot";
+              Return = function "terminal()";
+              S-Return = exec "foot";
               a = exec "foot pulsemixer";
               i = exec "foot htop";
               l = exec "librewolf";
