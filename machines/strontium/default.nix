@@ -60,6 +60,10 @@
           icon = "";
         };
 
+        "2" = {
+          icon = "󰊴";
+        };
+
         "3" = {
           icon = "";
           autostart = [ "librewolf" ];
