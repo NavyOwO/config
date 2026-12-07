@@ -38,4 +38,44 @@
       };
     };
   };
+
+  home-manager.sharedModules = [{
+    aquaris.hyprland = {
+      monitors = {
+        primary = {
+          output = "HDMI-A-1";
+          mode = "1920x1080@240";
+        };
+
+        secondary = {
+          output = "DP-2";
+          mode = "1920x1080@60";
+          position = "-1080x-350";
+          transform = 1;
+        };
+      };
+
+      workspaces = {
+        "1" = {
+          icon = "";
+        };
+
+        "3" = {
+          icon = "";
+          autostart = [ "librewolf" ];
+        };
+
+        "4" = {
+          icon = "󰓓";
+          autostart = [ "steam" ];
+        };
+
+        "name:secondary" = {
+          icon = "";
+          autostart = [ "equibop" "obs" "foot rmpc" ];
+          rules = [ { class = "equibop"; } ];
+        };
+      };
+    };
+  }];
 }

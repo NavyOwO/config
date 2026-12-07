@@ -62,18 +62,6 @@ in
           all-outputs = false;
           sort-by-number = true;
           format = "{icon}";
-          format-icons = {
-            "1" = "";
-            "10" = "10";
-            "2" = "";
-            "3" = "";
-            "4" = "󰓓";
-            "5" = "5";
-            "6" = "6";
-            "7" = "7";
-            "8" = "8";
-            "9" = "9";
-          };
         };
 
         pulseaudio = {
