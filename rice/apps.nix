@@ -157,6 +157,7 @@
       gimp
       grim
       heroic
+      hyprpicker
       kdePackages.dolphin
       kdePackages.kdenlive
       krita
