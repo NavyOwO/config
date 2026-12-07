@@ -154,6 +154,9 @@ in
               C-f = fullscreen { internal = 2; }; # true fullscreen
               A-f = fullscreen { client = 2; }; # fake fullscreen
 
+              "code:49" = dsp ''focus({ workspace = "name:secondary" })'';
+              "S-code:49" = dsp ''window.move({ workspace = "name:secondary" })'';
+
               "mouse:272" = dsp "window.drag()";
               "mouse:273" = dsp "window.resize()";
             };
