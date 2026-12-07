@@ -74,7 +74,6 @@ in
 
       workspaces = pipe 10 [
         (genList (x: toString (x + 1)))
-        (x: x ++ ["name:secondary"])
         (map mkWorkspace)
         listToAttrs
       ];

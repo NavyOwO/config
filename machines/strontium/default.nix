@@ -68,13 +68,24 @@
         "4" = {
           icon = "󰓓";
           autostart = [ "steam" ];
+          rules = [{ class = "steam"; }];
         };
+      };
 
-        "name:secondary" = {
-          icon = "";
-          autostart = [ "equibop" "obs" "foot rmpc" ];
-          rules = [ { class = "equibop"; } ];
-        };
+      settings = {
+        window_rule = [
+          { match.class = "com.obsproject.Studio"; workspace = "name:secondary silent"; }
+          { match.class = "equibop"; workspace = "name:secondary silent"; }
+          { match.class = "rmpc"; workspace = "name:secondary silent"; }
+        ];
+      };
+
+      events = f: with f; {
+        "hyprland.start" = [
+          (exec "env LD_LIBRARY_PATH=/run/opengl-driver/lib obs")
+          (exec "equibop")
+          (exec "foot -a rmpc rmpc")
+        ];
       };
     };
   }];
